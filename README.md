@@ -32,10 +32,6 @@ I'm currently deep in the intersection of **generative AI and modern web archite
 
 <table align="center">
   <tr>
-    <td align="center" width="220">
-      <img src="assets/owl.svg" width="170" alt="Owl mascot" />
-      <br/><sub><b>The night-owl keeps the streak alive</b></sub>
-    </td>
     <td align="center">
       <img src="https://streak-stats.demolab.com?user=Sahilpatil009&theme=dark&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E&border=1F6FEB&hide_border=false" alt="GitHub streak" />
     </td>
